@@ -45,6 +45,12 @@ public class Player : MonoBehaviour
 
     private SpriteRenderer spriteRenderer;
 
+    private BoxCollider2D boxCollider;
+    private Transform spriteTransform;
+    private Vector2 baseColliderOffset;
+    private bool facingRight = true;
+
+
     private bool Grounded;
 
     private bool canDoubleJump;
@@ -73,23 +79,37 @@ public class Player : MonoBehaviour
 
     void Start()
     {
-        rb = GetComponent<Rigidbody2D> ();
+  rb = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
 
+        boxCollider = GetComponent<BoxCollider2D>();
+        if (boxCollider == null)
+        {
+            boxCollider = GetComponentInChildren<BoxCollider2D>();
+        }
+
+        if (boxCollider != null)
+        {
+            baseColliderOffset = boxCollider.offset;
+        }
+
+        if (spriteRenderer != null)
+        {
+            spriteTransform = spriteRenderer.transform;
+        }
+
         audioSource = GetComponent<AudioSource>();
-        if(audioSource == null)
+        if (audioSource == null)
         {
             audioSource = gameObject.AddComponent<AudioSource>();
-                   
-                    }
-        if(anim == null)
+        }
+        if (anim == null)
         {
-            anim = GetComponent<Animator>();
+            anim = GetComponentInChildren<Animator>(); 
         }
         UpdatePlayerUI();
 
-
-        if(playerCinemachineCam != null)
+        if (playerCinemachineCam != null)
         {
             playerPerlin = playerCinemachineCam.GetComponent<CinemachineBasicMultiChannelPerlin>();
         }
@@ -128,15 +148,19 @@ public class Player : MonoBehaviour
             anim.SetBool("isRunning", isMoving);
         }
 
-        if(spriteRenderer != null && !isWallJumping)
+        if (!isWallJumping)
         {
-            if(move > 0) 
-            spriteRenderer.flipX = false;
-
-            else if(move < 0) 
-            spriteRenderer.flipX = true;
+           if (move > 0f)
+            {
+                SetFacingDirection(true);
+            }
+            else if (move < 0f)
+            {
+                SetFacingDirection(false);
+            }
         }
 
+       
         if(groundCheck != null)
         {
             Grounded = Physics2D.Raycast(groundCheck.position, Vector2.down, 0.14f, groundLayer);
@@ -174,8 +198,7 @@ if(enableWallJump)
                 rb.linearVelocity = new Vector2(wallJumpingDirection * wallJumpingPower.x, wallJumpingPower.y);
                 wallJumpingCounter = 0f;
 
-                if(spriteRenderer != null) 
-                spriteRenderer.flipX = wallJumpingDirection > 0 ? false : true;
+                SetFacingDirection(wallJumpingDirection > 0f);
 
                 isWallJumping = false;
                 PlaySound(jumpSfx);
@@ -200,6 +223,33 @@ if(enableWallJump)
 
 
       
+    }
+
+    private void SetFacingDirection(bool faceRight)
+    {
+        facingRight = faceRight;
+
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.flipX = !facingRight;
+        }
+
+       if (boxCollider != null)
+        {
+            float sign = facingRight ? -1f : -1f;
+
+            if (Mathf.Abs(baseColliderOffset.x) > 0.0001f)
+            {
+                boxCollider.offset = new Vector2(Mathf.Abs(baseColliderOffset.x) * sign, baseColliderOffset.y);
+            }
+            else if (spriteTransform != null && boxCollider.gameObject == spriteTransform.gameObject)
+            {
+                spriteRenderer.flipX = false;
+                Vector3 scale = spriteTransform.localScale;
+                scale.x = Mathf.Abs(scale.x) * sign;
+                spriteTransform.localScale = scale;
+            }
+        }
     }
 
     private void CheckWalls()
