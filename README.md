@@ -1,4 +1,4 @@
-# SURVIVE TO EXIT - Platformer X Space [![Hackatime](https://img.shields.io/badge/Hackatime-88h.9M-ff477e?logo=wakatime&logoColor=white)](https://github.com/DilsanBasnet)
+# SURVIVE TO EXIT - Platformer X Space 
 
 ## GAME : [SURVIVETOEXIT](https://dilsanbasnet.itch.io/survivetoexit)
 
