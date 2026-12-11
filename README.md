@@ -1,29 +1,30 @@
 # SURVIVE TO EXIT - Platformer X Space 
 
-**Survive To Exit** is a 2D space platformer and rocket-landing game built in Unity. The game combines a troll-style platformer inspired by Level Devil with a precision rocket-landing simulator. Every stage is designed to be frustrating, huge, difficult, and fun—built to test patience and temper across 20 intense levels
+## GAME : [SURVIVETOEXIT](https://dilsanbasnet.itch.io/survivetoexit)
 
+## TUTORIAL : https://www.youtube.com/watch?v=CFHHrhnejv4
+
+**Survive To Exit**is a 2D space platformer game and rocket landing game, combination of 2 games together, where are trolling levels like Level Devils and Player parts , after completing the player side then the player can touch the rocket and fly it to reach the landing pad and go to next level.there are many obstacles, and trolling levels like a Level Devil.. it is very fun and frustrating and patiance test game.. 
 ---
 
-## How the Game Works : 
+## Game Works : 
 
 Each Levels has Two Main Parts : 
-1. **Astronaut Platforming:** Navigating tilemap stages on foot, jumping across gaps, collecting coins and gems, avoiding hidden traps, and reaching the rocket.
-2. **Rocket Flying:** Piloting the rocket through tight spaces, managing fuel, dodging hazards, and landing safely on the landing pad without crashing or flying too fast.
+1. **Player Side:** Player part in which player side were are obstacles, and levels like level devil , coins, obstacles, etc.. and after completing player side the player go to rocket side
+2. **Rocket Side:** Rocket part , in which after player touch or reached the rocket, then player can fly it and after reaching the landing pad then the next level load.. 
 
 ---
 
-## FEATURES : 
+## FEATURES of my game : 
 
-* **20 HandCrafted levels:** Starts manageable and ramps up into massive, frustrating stages. More awesome levels are planned for future updates.
-* **Lasers & Deadly Obstacles:** 
-* **Dual Timer System:**  Flashing laser balls,laser gates, rotating traps, and instant-death zones, moving traps.
-* **Teleportation Portals:** Portals for player side - that warp the player from one side to another.
-* **Jumping Spring Levels:** Bouncy spring that lauch the player high into the air.
- * **Level Countdown Timer:** Every level has a strict time limit. Running out of time triggers a Time Out screen.
-  * **Total Game Timer:** A global speedrun clock tracks total time from Level 1 all the way to the Level 20 completion screen.
-* **5-Star Rating System:** Finishing a level awards 1 to 5 stars based on how fast the stage was cleared compared to its target time.
-* **Fuel, Coins & Gems:** Limited rocket fuel requires careful thrusting, while coins and gems are scattered across risky spots.
-* **Music & Sound Effects:** Separate background tracks for menus, platforming, and rocket flight, along with sound effects for explosions, thrusters, lasers, pickups, and UI clicks.  Etc.... 
+* There are for now 20 trolling levels. having obstacles and trolling mechanizem.. 
+* Lasers and death trap Obstacles.. 
+* Timer System  for level time and total time.. 
+* Teleporting Portals .. 
+*  Jumping Springs levels 
+* Star Rating system , if you play well then you will get more stars.. 
+* Fuels, coins , gems for player collecting items and fuel for rocket to fly.. 
+* Music  and Sfx such as separte backgrounds tracks for menues, rocket flying sfx, explosions sfxs, thrusters, lasers, pickups and many other sfx and music to make it more interesing and fun .. Etc.... 
 
 ---
 
@@ -32,11 +33,11 @@ Each Levels has Two Main Parts :
 DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORLS CAN BE OPPOSITE AND CHANGE... 
 
 - **A** / **Left Arrow** - Move left
-  - **D** / **Right Arrow** - Move Right
-  - **SpaceBar / Up Arrow / W Key** - Jump
-  - **SpaceBar 2 Times** - Double Jump - In Some Levels
-  - **T Key** - Pause / Resume.
-  - **E Key Hold** - For some Levels to unlock Red Doors.. 
+- **D** / **Right Arrow** - Move Right
+- **SpaceBar / Up Arrow / W Key** - Jump
+- **SpaceBar 2 Times** - Double Jump - In Some Levels..
+- **T Key** - Pause / Resume.
+- **E Key Hold** - For some Levels to unlock Red Doors.. 
  
   ---
 
@@ -95,6 +96,14 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 ## LEVEL COMPLETE PANEL: 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/3b0fa9c5-e126-478e-858b-2ff0ac025b72" />
+
+
+## Author: 
+---
+[DILSAN BASNET](https://github.com/DilsanBasnet)
+
+
+
 
 ---
 ## GAME COMPLETE SCENE : 
