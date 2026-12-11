@@ -3681,6 +3681,18 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2006980507047384539, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.4485557
+      objectReference: {fileID: 0}
+    - target: {fileID: 2006980507047384539, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.66943187
+      objectReference: {fileID: 0}
+    - target: {fileID: 2006980507047384539, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.6805936
+      objectReference: {fileID: 0}
+    - target: {fileID: 2006980507047384539, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.62
       objectReference: {fileID: 0}
@@ -3688,17 +3700,65 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 4.56
       objectReference: {fileID: 0}
+    - target: {fileID: 2270830008576674560, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_Size.y
+      value: 2.4780662
+      objectReference: {fileID: 0}
+    - target: {fileID: 2270830008576674560, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.16818655
+      objectReference: {fileID: 0}
+    - target: {fileID: 2894346789979015422, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0.23387459
+      objectReference: {fileID: 0}
+    - target: {fileID: 2894346789979015422, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 2.451262
+      objectReference: {fileID: 0}
+    - target: {fileID: 6440742928998521051, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_Size.y
+      value: 2.7876222
+      objectReference: {fileID: 0}
+    - target: {fileID: 6440742928998521051, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.00000059604645
+      objectReference: {fileID: 0}
     - target: {fileID: 6537571074937941721, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
       propertyPath: m_Name
       value: PortalDoors
       objectReference: {fileID: 0}
+    - target: {fileID: 6620470612772269016, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0.31109315
+      objectReference: {fileID: 0}
+    - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.50967664
+      objectReference: {fileID: 0}
+    - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5113612
+      objectReference: {fileID: 0}
+    - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5198873
+      objectReference: {fileID: 0}
     - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 10.11
+      value: 10.06
       objectReference: {fileID: 0}
     - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.55
+      value: -7.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8704490418927727235, guid: 85657091352b8b84594a23532c00d5dd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.0002629518
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

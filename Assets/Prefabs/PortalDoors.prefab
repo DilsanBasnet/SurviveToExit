@@ -84,12 +84,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8387552568761871660, guid: afb4cc5ba96d8d5489b5006c66e8b7f0, type: 3}
+  m_Sprite: {fileID: -2299751581304162321, guid: 0e62526a65c18c1418979daebe94374f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 2.24, y: 1.97}
+  m_Size: {x: 2.28, y: 4.38}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -184,8 +184,8 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.24, y: 1.97}
-    newSize: {x: 2.24, y: 1.97}
+    oldSize: {x: 2.28, y: 4.38}
+    newSize: {x: 2.28, y: 4.38}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -237,7 +237,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 8.199862, y: -6.2830696, z: 0}
-  m_LocalScale: {x: 0.58915836, y: 0.8792696, z: 0.89393}
+  m_LocalScale: {x: 0.87637305, y: 0.8792696, z: 0.89393}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1976126683237938870}
@@ -291,12 +291,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8387552568761871660, guid: afb4cc5ba96d8d5489b5006c66e8b7f0, type: 3}
+  m_Sprite: {fileID: -2299751581304162321, guid: 0e62526a65c18c1418979daebe94374f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 2.24, y: 1.97}
+  m_Size: {x: 2.1, y: 3.77}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -391,8 +391,8 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.24, y: 1.97}
-    newSize: {x: 2.24, y: 1.97}
+    oldSize: {x: 2.28, y: 4.38}
+    newSize: {x: 2.1, y: 3.77}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
