@@ -7,7 +7,7 @@
 **Survive To Exit**is a 2D space platformer game and rocket landing game, combination of 2 games together, where are trolling levels like Level Devils and Player parts , after completing the player side then the player can touch the rocket and fly it to reach the landing pad and go to next level.there are many obstacles, and trolling levels like a Level Devil.. it is very fun and frustrating and patiance test game.. 
 ---
 
-## Game Works : 
+## My game works like this in two parts: 
 
 Each Levels has Two Main Parts : 
 1. **Player Side:** Player part in which player side were are obstacles, and levels like level devil , coins, obstacles, etc.. and after completing player side the player go to rocket side
@@ -53,49 +53,36 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 
 ## MAINMENU SCENE:
     
-<img width="500" alt="mainmenu" src="https://github.com/user-attachments/assets/33cec458-c6a4-487d-a4f6-a2652afbb830" />
+<img width="500" alt="Screenshot 2026-12-11 195120" src="https://github.com/user-attachments/assets/858c90ec-55d5-4698-a9fb-1498448c6afd" />
+
 
 ## LEVELS SCENE: 
 
-<img width="500" alt="levelscene" src="https://github.com/user-attachments/assets/b20417ce-7b71-43b2-bbd0-5a27f5529458" />
+<img width="500" alt="Screenshot 2026-12-11 195609" src="https://github.com/user-attachments/assets/455cde69-8e33-4fa5-91ae-54e23a1194fe" />
 
-# SOME LEVELS: 
-## LEVEL 1
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/8ae1e2d9-1b53-4661-bd55-43addb96acb5" />
-
----
- ## LEVEL 10
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/b97ea987-0a76-4a47-b2bd-dc7f35a88801" />
-
----
-## LEVEL 16
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/fe8e53b8-b97e-4cef-8726-14c1c378b6c8" />
-
----
-## LEVEL 19
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/d6070ed7-3e39-4271-9656-eb3182c76486" />
----
 
 ## ROCKET SIDE
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/16e9095d-2460-4948-ab69-e6fe5f63cbd6" />
+
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/93c19632-d185-46c9-a148-b0c9f19504d9" />
 
 
 ---
  ## GAME PAUSED PANEL: 
  
- <img width="500" alt="image" src="https://github.com/user-attachments/assets/2a6229c2-03dc-4c9e-a5b0-246ac89019d8" />
+ <img width="500" alt="Screenshot 2026-12-11 195700" src="https://github.com/user-attachments/assets/1d7eed2e-016c-48ca-a9e6-e027efe74706" />
+
  
  ---
  ## TIMEOUT PANEL:
  
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/5d2aab4a-d3ab-42a5-9d5c-73bd63b7babc" />
+<img width="500"  alt="Screenshot 2026-12-11 195817" src="https://github.com/user-attachments/assets/559cb58a-0379-44f6-b20f-a8e822c8eb6b" />
+
 
 ---
 ## LEVEL COMPLETE PANEL: 
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/3b0fa9c5-e126-478e-858b-2ff0ac025b72" />
+<img width="500" alt="Screenshot 2026-12-11 195547" src="https://github.com/user-attachments/assets/8411abc3-6aec-4600-9385-b9ca9656559a" />
 
 
 ## Author: 
@@ -107,7 +94,9 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 
 ---
 ## GAME COMPLETE SCENE : 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/701fddbf-8099-45ed-8c94-5febca788dc2" />
+<img width="500"  alt="Screenshot 2026-12-11 201757" src="https://github.com/user-attachments/assets/d7d08d28-61f0-40d1-99b1-3e696fa86edd" />
+
+
 
 
 
