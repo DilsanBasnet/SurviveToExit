@@ -1232,7 +1232,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8208667042350683445, guid: c51052bfe8f55e1418eaefc8451aa9e1, type: 3}
+  m_Sprite: {fileID: -8150267264930273194, guid: 3c6d697ea48ac0641ba93ec76ad0ba8b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1251,8 +1251,8 @@ Transform:
   m_GameObject: {fileID: 686679085}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.05, y: -1.32, z: 0}
-  m_LocalScale: {x: 0.7028643, y: 0.7028643, z: 0.7028643}
+  m_LocalPosition: {x: -0.13, y: -1.32, z: 0}
+  m_LocalScale: {x: 12.674872, y: 12.674872, z: 12.674872}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -2382,7 +2382,7 @@ GameObject:
   - component: {fileID: 1497521367}
   - component: {fileID: 1497521366}
   m_Layer: 0
-  m_Name: UFO
+  m_Name: rocket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

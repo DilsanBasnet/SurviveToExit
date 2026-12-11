@@ -1,22 +1,37 @@
 fileFormatVersion: 2
-guid: ceaf173a10ead514ea492000005301b6
+guid: 3c6d697ea48ac0641ba93ec76ad0ba8b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1371116507410268128
-    second: run5_0
+      213: 4154116247259710548
+    second: playerrun_0
   - first:
-      213: -2610389309690301637
-    second: run5_1
+      213: 6566490071058371313
+    second: playerrun_1
   - first:
-      213: -5553996054338141491
-    second: run5_2
+      213: -3277120799113184706
+    second: playerrun_2
   - first:
-      213: 2855911058492374680
-    second: run5_3
+      213: -5333899125598757372
+    second: playerrun_3
   - first:
-      213: -6753479598304298860
-    second: run5_4
+      213: 6822854411429222528
+    second: playerrun_4
+  - first:
+      213: 3493932143506635944
+    second: playerrun_5
+  - first:
+      213: 5313582734612751587
+    second: playerrun_6
+  - first:
+      213: -5656830848200475193
+    second: playerrun_7
+  - first:
+      213: -8150267264930273194
+    second: playerrun_8
+  - first:
+      213: 8416138680596622122
+    second: playerrun_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,7 +102,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -125,13 +140,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: run5_0
+      name: playerrun_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 7
-        width: 176
-        height: 264
+        x: 46
+        y: 47
+        width: 35
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,20 +155,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 020032e0dc0d8fce0800000000000000
-      internalID: -1371116507410268128
+      spriteID: 4540899a7b266a930800000000000000
+      internalID: 4154116247259710548
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: run5_1
+      name: playerrun_1
       rect:
         serializedVersion: 2
-        x: 230
-        y: 7
-        width: 170
-        height: 264
+        x: 174
+        y: 47
+        width: 33
+        height: 36
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,20 +177,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b33be66d0c806cbd0800000000000000
-      internalID: -2610389309690301637
+      spriteID: 1f2509acdebd02b50800000000000000
+      internalID: 6566490071058371313
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: run5_2
+      name: playerrun_2
       rect:
         serializedVersion: 2
-        x: 430
-        y: 7
-        width: 178
-        height: 269
+        x: 301
+        y: 47
+        width: 34
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,20 +199,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: dc20141d30e3ce2b0800000000000000
-      internalID: -5553996054338141491
+      spriteID: e3a70d20ff35582d0800000000000000
+      internalID: -3277120799113184706
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: run5_3
+      name: playerrun_3
       rect:
         serializedVersion: 2
-        x: 636
-        y: 7
-        width: 176
-        height: 264
+        x: 429
+        y: 47
+        width: 42
+        height: 37
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -206,20 +221,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 89e3c87f9fb32a720800000000000000
-      internalID: 2855911058492374680
+      spriteID: 40e5be6610f2af5b0800000000000000
+      internalID: -5333899125598757372
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: run5_4
+      name: playerrun_4
       rect:
         serializedVersion: 2
-        x: 842
-        y: 7
-        width: 168
-        height: 264
+        x: 558
+        y: 50
+        width: 41
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,8 +243,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 49879393612d642a0800000000000000
-      internalID: -6753479598304298860
+      spriteID: 088127b20f5afae50800000000000000
+      internalID: 6822854411429222528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerrun_5
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 47
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac380bd5c0fc7030800000000000000
+      internalID: 3493932143506635944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerrun_6
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 47
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4ed353853adb940800000000000000
+      internalID: 5313582734612751587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerrun_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 47
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cdf9829056ee71b0800000000000000
+      internalID: -5656830848200475193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerrun_8
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 47
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6582651ca1f64ee80800000000000000
+      internalID: -8150267264930273194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerrun_9
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 50
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2be2651a812cc470800000000000000
+      internalID: 8416138680596622122
       vertices: []
       indices: 
       edges: []
@@ -248,11 +373,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      run5_0: -1371116507410268128
-      run5_1: -2610389309690301637
-      run5_2: -5553996054338141491
-      run5_3: 2855911058492374680
-      run5_4: -6753479598304298860
+      playerrun_0: 4154116247259710548
+      playerrun_1: 6566490071058371313
+      playerrun_2: -3277120799113184706
+      playerrun_3: -5333899125598757372
+      playerrun_4: 6822854411429222528
+      playerrun_5: 3493932143506635944
+      playerrun_6: 5313582734612751587
+      playerrun_7: -5656830848200475193
+      playerrun_8: -8150267264930273194
+      playerrun_9: 8416138680596622122
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

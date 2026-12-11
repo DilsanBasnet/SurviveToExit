@@ -6743,19 +6743,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1805858805621903640, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Size.x
-      value: 0.72826266
+      value: 0.93951315
       objectReference: {fileID: 0}
     - target: {fileID: 1805858805621903640, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Size.y
-      value: 1.7586355
+      value: 1.6868051
       objectReference: {fileID: 0}
     - target: {fileID: 1805858805621903640, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Offset.x
-      value: 0.12658983
+      value: 0.39064667
       objectReference: {fileID: 0}
     - target: {fileID: 1805858805621903640, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Offset.y
-      value: -0.71313965
+      value: -0.74905485
       objectReference: {fileID: 0}
     - target: {fileID: 3733640592705164738, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Name

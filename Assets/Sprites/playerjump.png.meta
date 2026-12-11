@@ -1,22 +1,25 @@
 fileFormatVersion: 2
-guid: 0c7bc0aae6a050f478c578a1e63bd603
+guid: 2f20d74ea7092f049b5e8e667f03cab3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8135014397435781661
-    second: idle5_0
+      213: 2260995478452537187
+    second: playerjump_0
   - first:
-      213: -3929674860984880755
-    second: idle5_1
+      213: -1735873171813372789
+    second: playerjump_1
   - first:
-      213: -2072582193682102617
-    second: idle5_2
+      213: 762767772398979582
+    second: playerjump_2
   - first:
-      213: -1554504778926329134
-    second: idle5_3
+      213: 2784383635591355077
+    second: playerjump_3
   - first:
-      213: -6718412695772797387
-    second: idle5_4
+      213: 4354163366000593399
+    second: playerjump_4
+  - first:
+      213: -273501254872655591
+    second: playerjump_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +52,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,7 +90,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -125,13 +128,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: idle5_0
+      name: playerjump_0
       rect:
         serializedVersion: 2
-        x: 26
-        y: 10
-        width: 158
-        height: 264
+        x: 43
+        y: 47
+        width: 33
+        height: 35
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,20 +143,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d1229d94e7065e070800000000000000
-      internalID: 8135014397435781661
+      spriteID: 3678deb886ba06f10800000000000000
+      internalID: 2260995478452537187
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: idle5_1
+      name: playerjump_1
       rect:
         serializedVersion: 2
-        x: 230
-        y: 10
-        width: 156
-        height: 264
+        x: 181
+        y: 47
+        width: 18
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,20 +165,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d81b634c88df679c0800000000000000
-      internalID: -3929674860984880755
+      spriteID: b8ceeea1c80f8e7e0800000000000000
+      internalID: -1735873171813372789
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: idle5_2
+      name: playerjump_2
       rect:
         serializedVersion: 2
-        x: 434
-        y: 10
-        width: 158
-        height: 267
+        x: 304
+        y: 47
+        width: 30
+        height: 46
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,20 +187,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7a647c1d975bc33e0800000000000000
-      internalID: -2072582193682102617
+      spriteID: ef905f76f35e59a00800000000000000
+      internalID: 762767772398979582
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: idle5_3
+      name: playerjump_3
       rect:
         serializedVersion: 2
-        x: 636
-        y: 10
-        width: 156
-        height: 264
+        x: 429
+        y: 48
+        width: 32
+        height: 42
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -206,20 +209,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 2d2f272c32a4d6ae0800000000000000
-      internalID: -1554504778926329134
+      spriteID: 5ca55dd0a2e14a620800000000000000
+      internalID: 2784383635591355077
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: idle5_4
+      name: playerjump_4
       rect:
         serializedVersion: 2
-        x: 840
-        y: 10
-        width: 165
-        height: 264
+        x: 557
+        y: 50
+        width: 31
+        height: 39
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,8 +231,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 536ecf5bf3763c2a0800000000000000
-      internalID: -6718412695772797387
+      spriteID: 7f90c7413881d6c30800000000000000
+      internalID: 4354163366000593399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playerjump_5
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 52
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91911b9ce04543cf0800000000000000
+      internalID: -273501254872655591
       vertices: []
       indices: 
       edges: []
@@ -248,11 +273,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      idle5_0: 8135014397435781661
-      idle5_1: -3929674860984880755
-      idle5_2: -2072582193682102617
-      idle5_3: -1554504778926329134
-      idle5_4: -6718412695772797387
+      playerjump_0: 2260995478452537187
+      playerjump_1: -1735873171813372789
+      playerjump_2: 762767772398979582
+      playerjump_3: 2784383635591355077
+      playerjump_4: 4354163366000593399
+      playerjump_5: -273501254872655591
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

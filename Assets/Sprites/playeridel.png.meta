@@ -1,22 +1,37 @@
 fileFormatVersion: 2
-guid: c51052bfe8f55e1418eaefc8451aa9e1
+guid: 9aebe88683ab16c499cff38ed6822427
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1351085145262751438
-    second: jump5_0
+      213: -931512865812580712
+    second: playeridel_0
   - first:
-      213: -1740814949690728295
-    second: jump5_1
+      213: 111288364125015760
+    second: playeridel_1
   - first:
-      213: -8466723901469349606
-    second: jump5_2
+      213: 4639774397574301963
+    second: playeridel_2
   - first:
-      213: 8208667042350683445
-    second: jump5_3
+      213: -6927932930576649624
+    second: playeridel_3
   - first:
-      213: -691875380873967468
-    second: jump5_4
+      213: 3093885001449920275
+    second: playeridel_4
+  - first:
+      213: 2023521603225052593
+    second: playeridel_5
+  - first:
+      213: 7990670438779695814
+    second: playeridel_6
+  - first:
+      213: 8169274669636409600
+    second: playeridel_7
+  - first:
+      213: -2689773626413672559
+    second: playeridel_8
+  - first:
+      213: -7701048832240168743
+    second: playeridel_9
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -63,7 +78,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 256
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,7 +102,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 2
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -125,13 +140,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: jump5_0
+      name: playeridel_0
       rect:
         serializedVersion: 2
-        x: 28
-        y: 5
-        width: 164
-        height: 250
+        x: 40
+        y: 47
+        width: 34
+        height: 39
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -140,20 +155,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ece71b008c400c210800000000000000
-      internalID: 1351085145262751438
+      spriteID: 896f881ebf99213f0800000000000000
+      internalID: -931512865812580712
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump5_1
+      name: playeridel_1
       rect:
         serializedVersion: 2
-        x: 236
-        y: 17
-        width: 154
-        height: 253
+        x: 168
+        y: 47
+        width: 34
+        height: 39
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -162,20 +177,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 990aef7c60267d7e0800000000000000
-      internalID: -1740814949690728295
+      spriteID: 0de4e437d206b8100800000000000000
+      internalID: 111288364125015760
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump5_2
+      name: playeridel_2
       rect:
         serializedVersion: 2
-        x: 412
-        y: 18
-        width: 210
-        height: 265
+        x: 296
+        y: 47
+        width: 34
+        height: 39
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -184,20 +199,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a192c916877208a80800000000000000
-      internalID: -8466723901469349606
+      spriteID: b094e556b3ac36040800000000000000
+      internalID: 4639774397574301963
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump5_3
+      name: playeridel_3
       rect:
         serializedVersion: 2
-        x: 634
-        y: 13
-        width: 172
-        height: 255
+        x: 424
+        y: 47
+        width: 34
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -206,20 +221,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 535d4c20f2b0be170800000000000000
-      internalID: 8208667042350683445
+      spriteID: 8627f3594b90bdf90800000000000000
+      internalID: -6927932930576649624
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: jump5_4
+      name: playeridel_4
       rect:
         serializedVersion: 2
-        x: 834
-        y: 5
-        width: 170
-        height: 244
+        x: 553
+        y: 47
+        width: 33
+        height: 38
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,8 +243,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 4984b2eb107f566f0800000000000000
-      internalID: -691875380873967468
+      spriteID: 317d4574400bfea20800000000000000
+      internalID: 3093885001449920275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playeridel_5
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 47
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b5ee835d2ef41c10800000000000000
+      internalID: 2023521603225052593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playeridel_6
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 47
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2bdac7d6094ee60800000000000000
+      internalID: 7990670438779695814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playeridel_7
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 47
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009564487081f5170800000000000000
+      internalID: 8169274669636409600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playeridel_8
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 47
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 197166743210caad0800000000000000
+      internalID: -2689773626413672559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playeridel_9
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 47
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d0536493e0602590800000000000000
+      internalID: -7701048832240168743
       vertices: []
       indices: 
       edges: []
@@ -248,11 +373,16 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      jump5_0: 1351085145262751438
-      jump5_1: -1740814949690728295
-      jump5_2: -8466723901469349606
-      jump5_3: 8208667042350683445
-      jump5_4: -691875380873967468
+      playeridel_0: -931512865812580712
+      playeridel_1: 111288364125015760
+      playeridel_2: 4639774397574301963
+      playeridel_3: -6927932930576649624
+      playeridel_4: 3093885001449920275
+      playeridel_5: 2023521603225052593
+      playeridel_6: 7990670438779695814
+      playeridel_7: 8169274669636409600
+      playeridel_8: -2689773626413672559
+      playeridel_9: -7701048832240168743
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
