@@ -5888,7 +5888,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.5418, y: 8.7, z: -10}
+  m_LocalPosition: {x: -2.62, y: 8.32, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9377,13 +9377,25 @@ PrefabInstance:
       propertyPath: m_LocalPosition.x
       value: -0.104
       objectReference: {fileID: 0}
+    - target: {fileID: 2862958939067455148, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2862958939067455148, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2862958939067455148, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3441454001390268501, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Size.x
-      value: 1.0573555
+      value: 6.277652
       objectReference: {fileID: 0}
     - target: {fileID: 3441454001390268501, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Offset.x
-      value: 0.13783544
+      value: -0.09945154
       objectReference: {fileID: 0}
     - target: {fileID: 3733640592705164738, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_Name
@@ -9391,23 +9403,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.7790333
+      value: 0.09738557
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.7988489
+      value: 0.09986269
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.6618662
+      value: 0.08273872
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.5418
+      value: -2.62
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.7
+      value: 8.32
       objectReference: {fileID: 0}
     - target: {fileID: 4953651753130199631, guid: 62267cd14c1f597429c929dd3007eb25, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9606,11 +9618,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5220572940469293264, guid: 67025f750a714a34fb7d1cfcd2077193, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.5418
+      value: -2.62
       objectReference: {fileID: 0}
     - target: {fileID: 5220572940469293264, guid: 67025f750a714a34fb7d1cfcd2077193, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.7
+      value: 8.32
       objectReference: {fileID: 0}
     - target: {fileID: 5220572940469293264, guid: 67025f750a714a34fb7d1cfcd2077193, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9921,6 +9933,18 @@ PrefabInstance:
     - target: {fileID: 3818865235153593781, guid: 29ea4f561b051444bb0868b04ee63c04, type: 3}
       propertyPath: m_Name
       value: star background
+      objectReference: {fileID: 0}
+    - target: {fileID: 7463386634792636752, guid: 29ea4f561b051444bb0868b04ee63c04, type: 3}
+      propertyPath: m_Color.b
+      value: 0.7283019
+      objectReference: {fileID: 0}
+    - target: {fileID: 7463386634792636752, guid: 29ea4f561b051444bb0868b04ee63c04, type: 3}
+      propertyPath: m_Color.g
+      value: 0.7283019
+      objectReference: {fileID: 0}
+    - target: {fileID: 7463386634792636752, guid: 29ea4f561b051444bb0868b04ee63c04, type: 3}
+      propertyPath: m_Color.r
+      value: 0.7283019
       objectReference: {fileID: 0}
     - target: {fileID: 9025249516916298956, guid: 29ea4f561b051444bb0868b04ee63c04, type: 3}
       propertyPath: m_LocalPosition.x
