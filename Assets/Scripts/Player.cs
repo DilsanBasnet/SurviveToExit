@@ -7,8 +7,8 @@ using Unity.Cinemachine;
 
 public class Player : MonoBehaviour
 {
+ public float speed = 8f;
 
-    public float speed = 8f;
     public float jump = 12f;
     public Transform groundCheck;
 
