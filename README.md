@@ -2,7 +2,7 @@
 
 ## GAME : [SURVIVETOEXIT](https://dilsanbasnet.itch.io/survivetoexit)
 
-## TUTORIAL : https://www.youtube.com/watch?v=CFHHrhnejv4
+
 
 **Survive To Exit**is a 2D space platformer game and rocket landing game, combination of 2 games together, where are trolling levels like Level Devils and Player parts , after completing the player side then the player can touch the rocket and fly it to reach the landing pad and go to next level.there are many obstacles, and trolling levels like a Level Devil.. it is very fun and frustrating and patiance test game.. 
 ---
@@ -43,17 +43,18 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 
   ## CREDITS & ASSETS :
 
- * **Game Engine:** Unity 6 (2D Tilemaps & Cinemachine)
+ * **Game Engine:** Unity 
  *  **CODE EDITOR:** VS CODE
-* **Sprites & Art:** Unity Asset Store, Pinterest, and free 2D sprite sites
-* **Music & Sound Effects:** Pixabay
+* **Sprites & Assets:** Unity Asset Store, Pinterest,  Old Project, Friends Old Projects also
+* **Music & SFXs:** Pixabay
 * **Fonts:** 1001 Fonts
 
 # SCREENSHOTS: 
 
 ## MAINMENU SCENE:
     
-<img width="500" alt="Screenshot 2026-12-11 195120" src="https://github.com/user-attachments/assets/858c90ec-55d5-4698-a9fb-1498448c6afd" />
+<img width="500" alt="mainmenu" src="https://github.com/user-attachments/assets/58646a2c-2cc0-4cd9-95fd-d94b3485872e" />
+
 
 
 ## LEVELS SCENE: 
@@ -84,6 +85,10 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 
 <img width="500" alt="Screenshot 2026-12-11 195547" src="https://github.com/user-attachments/assets/8411abc3-6aec-4600-9385-b9ca9656559a" />
 
+## GAME COMPLETE SCENE : 
+<img width="500" alt="gamecompletescene" src="https://github.com/user-attachments/assets/36cfa5a8-0c77-4c76-b075-0f048fb0309f" />
+
+## TUTORIAL : https://www.youtube.com/watch?v=CFHHrhnejv4
 
 ## Author: 
 ---
@@ -93,8 +98,8 @@ DON'T RELAY ON THESE KEYS, BECAUSE THERE ARE CONTROLS LEVELS , WHERE THE CONTORL
 
 
 ---
-## GAME COMPLETE SCENE : 
-<img width="500"  alt="Screenshot 2026-12-11 201757" src="https://github.com/user-attachments/assets/d7d08d28-61f0-40d1-99b1-3e696fa86edd" />
+
+
 
 
 
